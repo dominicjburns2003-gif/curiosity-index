@@ -1,23 +1,24 @@
 article,company,ticker,exchange,link,peak_day,peak_views,week_views,days_in_top,surge,status,week_start,week_end
-Nvidia,Nvidia,NVDA,Nasdaq,is the company,2026-11-24,89488,275891,7,2.880468661985054,page tracked,2026-11-21,2026-11-27
-Rockstar_Games,Take-Two Interactive,TTWO,Nasdaq,part of,2026-11-21,77791,315815,7,1.960919907236245,company tracked,2026-11-21,2026-11-27
-Google,Alphabet,GOOGL,Nasdaq,is the company,2026-11-27,71241,166840,7,4.471239238904173,page tracked,2026-11-21,2026-11-27
-Anthropic,Anthropic,ANT,Nasdaq,is the company,2026-11-21,37227,132348,7,2.348188097265588,new to the index,2026-11-21,2026-11-27
-YouTube,Alphabet,GOOGL,Nasdaq,owned by,2026-11-23,35433,220646,7,1.1478567919098552,page tracked,2026-11-21,2026-11-27
-Roblox,RBLX,RBLX,NYSE,developed by,2026-11-26,25663,81659,4,2.749803557396957,new to the index,2026-11-21,2026-11-27
-Manchester_United_F.C.,Manchester United F.C.,MANU,NYSE,is the company,2026-11-22,24073,92111,7,2.12290190775743,new to the index,2026-11-21,2026-11-27
-WhatsApp,Meta Platforms,META,Nasdaq,developed by,2026-11-21,22969,87619,7,2.13169373549884,page tracked,2026-11-21,2026-11-27
-Take-Two_Interactive,Take-Two Interactive,TTWO,Nasdaq,is the company,2026-11-21,22848,101643,7,1.7398058252427184,page tracked,2026-11-21,2026-11-27
-Estadio_Azteca,Grupo Televisa,TV,NYSE,owned by,2026-11-23,21962,66795,1,2.9391742689536726,new to the index,2026-11-21,2026-11-27
-Instagram,Meta Platforms,META,Nasdaq,developed by,2026-11-23,17417,110732,7,1.1198842629802284,page tracked,2026-11-21,2026-11-27
-PlayStation_5,Sony,SONY,NYSE,made by,2026-11-21,16922,84467,7,1.503175660670664,page tracked,2026-11-21,2026-11-27
-Rockstar_North,Take-Two Interactive,TTWO,Nasdaq,part of,2026-11-21,16838,75011,6,1.7366819658604506,company tracked,2026-11-21,2026-11-27
-Facebook,Meta Platforms,META,Nasdaq,owned by,2026-11-23,16118,103172,7,1.1108966848163209,company tracked,2026-11-21,2026-11-27
-Marvel_Cinematic_Universe,Walt Disney,DIS,NYSE,owned by,2026-11-24,14679,84327,7,1.2645589248793936,company tracked,2026-11-21,2026-11-27
-Reddit,Reddit Inc.,RDDT,NYSE,owned by,2026-11-24,14483,77162,7,1.3863973579667832,page tracked,2026-11-21,2026-11-27
-Wordle,The New York Times Company,NYT,NYSE,owned by,2026-11-27,14171,94582,7,1.057392645284849,page tracked,2026-11-21,2026-11-27
-Google_Chrome,Alphabet,GOOGL,Nasdaq,developed by,2026-11-24,13544,79980,7,1.2231922451682824,company tracked,2026-11-21,2026-11-27
-Enron,Enron,ENE,NYSE,is the company,2026-11-24,11104,56310,1,1.4737866654868823,new to the index,2026-11-21,2026-11-27
-Claude_(AI),Anthropic,ANT,Nasdaq,owned by,2026-11-23,9155,56043,4,1.1715150998123187,new to the index,2026-11-21,2026-11-27
-Dynatrace,Dynatrace,DT,NYSE,is the company,2026-11-24,8696,60482,7,1.0075309929324527,new to the index,2026-11-21,2026-11-27
-The_Legend_of_Zelda,Nintendo,NTDOY,Nasdaq,developed by,2026-11-22,8225,52497,1,1.114700036140224,company tracked,2026-11-21,2026-11-27
+Nvidia,Nvidia,NVDA,Nasdaq,is the company,2026-11-24,89488,272239,7,2.9380304348539816,page tracked,2026-11-22,2026-11-28
+Google,Alphabet,GOOGL,Nasdaq,is the company,2026-11-27,71241,167684,7,4.432110158331864,page tracked,2026-11-22,2026-11-28
+Rockstar_Games,Take-Two Interactive,TTWO,Nasdaq,part of,2026-11-22,59889,261431,7,1.7829236585922537,company tracked,2026-11-22,2026-11-28
+YouTube,Alphabet,GOOGL,Nasdaq,owned by,2026-11-23,35433,219299,7,1.1562659763088337,page tracked,2026-11-22,2026-11-28
+Roblox,RBLX,RBLX,NYSE,developed by,2026-11-26,25663,82087,4,2.728945129732029,new to the index,2026-11-22,2026-11-28
+Manchester_United_F.C.,Manchester United F.C.,MANU,NYSE,is the company,2026-11-22,24073,104665,7,1.7922126265634306,new to the index,2026-11-22,2026-11-28
+Estadio_Azteca,Grupo Televisa,TV,NYSE,owned by,2026-11-23,21962,67223,1,2.9113806588453635,new to the index,2026-11-22,2026-11-28
+Anthropic,Anthropic,ANT,Nasdaq,is the company,2026-11-23,20285,103416,7,1.46407477355018,new to the index,2026-11-22,2026-11-28
+Take-Two_Interactive,Take-Two Interactive,TTWO,Nasdaq,is the company,2026-11-22,18592,86890,6,1.6333128349292805,page tracked,2026-11-22,2026-11-28
+Instagram,Meta Platforms,META,Nasdaq,developed by,2026-11-23,17417,109935,7,1.1295315506171772,page tracked,2026-11-22,2026-11-28
+WhatsApp,Meta Platforms,META,Nasdaq,developed by,2026-11-22,17291,72966,7,1.8634216434665472,page tracked,2026-11-22,2026-11-28
+Facebook,Meta Platforms,META,Nasdaq,owned by,2026-11-23,16118,101259,7,1.1358569901692488,company tracked,2026-11-22,2026-11-28
+PlayStation_5,Sony,SONY,NYSE,made by,2026-11-22,15246,75721,7,1.5126250516742457,page tracked,2026-11-22,2026-11-28
+Marvel_Cinematic_Universe,Walt Disney,DIS,NYSE,owned by,2026-11-24,14679,87801,7,1.2044801838024124,company tracked,2026-11-22,2026-11-28
+Reddit,Reddit Inc.,RDDT,NYSE,owned by,2026-11-24,14483,76240,6,1.4070955519212396,page tracked,2026-11-22,2026-11-28
+Wordle,The New York Times Company,NYT,NYSE,owned by,2026-11-28,14308,96267,7,1.0474505545455655,page tracked,2026-11-22,2026-11-28
+Google_Chrome,Alphabet,GOOGL,Nasdaq,developed by,2026-11-24,13544,79891,7,1.2248330745926719,company tracked,2026-11-22,2026-11-28
+Rockstar_North,Take-Two Interactive,TTWO,Nasdaq,part of,2026-11-22,13309,66268,5,1.5078456919503767,company tracked,2026-11-22,2026-11-28
+Enron,Enron,ENE,NYSE,is the company,2026-11-24,11104,56738,1,1.459964061883683,new to the index,2026-11-22,2026-11-28
+Macy's,"Macy's, Inc.",M,NYSE,part of,2026-11-28,10113,54846,1,1.3564482596740661,new to the index,2026-11-22,2026-11-28
+Claude_(AI),Anthropic,ANT,Nasdaq,owned by,2026-11-23,9155,55497,3,1.1853178542143197,new to the index,2026-11-22,2026-11-28
+HomeView,Apple,AAPL,Nasdaq,developed by,2026-11-28,8768,53501,1,1.1760445308832406,company tracked,2026-11-22,2026-11-28
+Dynatrace,Dynatrace,DT,NYSE,is the company,2026-11-24,8696,60428,7,1.0085826954302946,new to the index,2026-11-22,2026-11-28
