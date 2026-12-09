@@ -1,24 +1,24 @@
 article,company,ticker,exchange,link,peak_day,peak_views,week_views,days_in_top,surge,status,week_start,week_end
-Berkshire_Hathaway,Berkshire Hathaway,BRK-B,NYSE,is the company,2026-12-02,184857,328598,7,7.71625353935203,page tracked,2026-12-01,2026-12-07
-Nvidia,Nvidia,NVDA,Nasdaq,is the company,2026-12-04,38123,145256,7,2.1350844277673544,page tracked,2026-12-01,2026-12-07
-YouTube,Alphabet,GOOGL,Nasdaq,owned by,2026-12-04,35792,238773,7,1.0579906493711235,page tracked,2026-12-01,2026-12-07
-Motive_Studio,Electronic Arts,EA,Nasdaq,part of,2026-12-03,30726,84100,2,3.454041293513696,new to the index,2026-12-01,2026-12-07
-Google_News,Alphabet,GOOGL,Nasdaq,owned by,2026-12-02,26410,80697,2,2.9189308674268237,company tracked,2026-12-01,2026-12-07
-Manchester_United_F.C.,Manchester United F.C.,MANU,NYSE,is the company,2026-12-05,23599,110725,7,1.62516355622891,new to the index,2026-12-01,2026-12-07
-Google,Alphabet,GOOGL,Nasdaq,is the company,2026-12-01,20279,127634,7,1.1333799077825906,page tracked,2026-12-01,2026-12-07
-Rockstar_Games,Take-Two Interactive,TTWO,Nasdaq,part of,2026-12-01,16959,90949,7,1.3752398972834168,company tracked,2026-12-01,2026-12-07
-Facebook,Meta Platforms,META,Nasdaq,owned by,2026-12-04,15708,102890,7,1.0810488403569545,company tracked,2026-12-01,2026-12-07
-Instagram,Meta Platforms,META,Nasdaq,developed by,2026-12-04,15285,105279,7,1.0190679378625243,page tracked,2026-12-01,2026-12-07
-Google_Chrome,Alphabet,GOOGL,Nasdaq,developed by,2026-12-07,15281,91443,7,1.2038286809695125,company tracked,2026-12-01,2026-12-07
-Nancy_Grace_Roman_Space_Telescope,Exelis Inc.,,NYSE,made by,2026-12-07,15002,60085,1,1.9965840782556619,new to the index,2026-12-01,2026-12-07
-Google_Search,Alphabet,GOOGL,Nasdaq,owned by,2026-12-04,14396,82992,5,1.2591987871012889,company tracked,2026-12-01,2026-12-07
-Wordle,The New York Times Company,NYT,NYSE,owned by,2026-12-07,14080,92123,7,1.0824801711876786,page tracked,2026-12-01,2026-12-07
-General_Dynamics_F-16_Fighting_Falcon,General Dynamics,GD,NYSE,developed by,2026-12-05,13412,58208,1,1.7964103937851594,company tracked,2026-12-01,2026-12-07
-Marvel_Cinematic_Universe,Walt Disney,DIS,NYSE,owned by,2026-12-07,13225,85405,7,1.099334995843724,company tracked,2026-12-01,2026-12-07
-WhatsApp,Meta Platforms,META,Nasdaq,developed by,2026-12-04,11418,74643,7,1.08355871886121,page tracked,2026-12-01,2026-12-07
-AR-15–style_rifle,"Sturm, Ruger & Co.",RGR,NYSE,made by,2026-12-03,11173,59721,2,1.3808601796160502,new to the index,2026-12-01,2026-12-07
-Anthropic,Anthropic,ANT,Nasdaq,is the company,2026-12-01,11095,61316,5,1.3255411083013082,new to the index,2026-12-01,2026-12-07
-Lockheed_Martin_F-35_Lightning_II,Lockheed Martin,LMT,NYSE,developed by,2026-12-04,10897,56351,1,1.4384212610551326,page tracked,2026-12-01,2026-12-07
-Reddit,Reddit Inc.,RDDT,NYSE,owned by,2026-12-06,9289,57523,6,1.1554919766140068,page tracked,2026-12-01,2026-12-07
-Dynatrace,Dynatrace,DT,NYSE,is the company,2026-12-02,8699,60715,7,1.0034220239926175,new to the index,2026-12-01,2026-12-07
-Star_Wars,Walt Disney,DIS,NYSE,owned by,2026-12-01,8683,53749,1,1.156037811210225,company tracked,2026-12-01,2026-12-07
+Berkshire_Hathaway,Berkshire Hathaway,BRK-B,NYSE,is the company,2026-12-02,184857,308051,6,9.003214442261799,page tracked,2026-12-02,2026-12-08
+Nancy_Grace_Roman_Space_Telescope,Exelis Inc.,,NYSE,made by,2026-12-08,49950,102572,2,5.6953365512523275,new to the index,2026-12-02,2026-12-08
+Nvidia,Nvidia,NVDA,Nasdaq,is the company,2026-12-04,38123,143357,7,2.173613090826159,page tracked,2026-12-02,2026-12-08
+YouTube,Alphabet,GOOGL,Nasdaq,owned by,2026-12-04,35792,237596,7,1.0641612653862162,page tracked,2026-12-02,2026-12-08
+Motive_Studio,Electronic Arts,EA,Nasdaq,part of,2026-12-03,30726,83814,2,3.472649186256781,new to the index,2026-12-02,2026-12-08
+Google_News,Alphabet,GOOGL,Nasdaq,owned by,2026-12-02,26410,71234,1,3.5351597358557916,company tracked,2026-12-02,2026-12-08
+Manchester_United_F.C.,Manchester United F.C.,MANU,NYSE,is the company,2026-12-05,23599,108426,7,1.6692090961604205,new to the index,2026-12-02,2026-12-08
+Google,Alphabet,GOOGL,Nasdaq,is the company,2026-12-08,20573,127928,7,1.1498113734805087,page tracked,2026-12-02,2026-12-08
+Facebook,Meta Platforms,META,Nasdaq,owned by,2026-12-04,15708,102480,7,1.0861568247821878,company tracked,2026-12-02,2026-12-08
+Instagram,Meta Platforms,META,Nasdaq,developed by,2026-12-04,15285,105630,7,1.0151087497924622,page tracked,2026-12-02,2026-12-08
+Google_Chrome,Alphabet,GOOGL,Nasdaq,developed by,2026-12-07,15281,93250,7,1.1759288948171709,company tracked,2026-12-02,2026-12-08
+Rockstar_Games,Take-Two Interactive,TTWO,Nasdaq,part of,2026-12-02,14955,83195,7,1.3149179366940211,company tracked,2026-12-02,2026-12-08
+Google_Search,Alphabet,GOOGL,Nasdaq,owned by,2026-12-04,14396,84609,5,1.2301995356985174,company tracked,2026-12-02,2026-12-08
+Wordle,The New York Times Company,NYT,NYSE,owned by,2026-12-07,14080,92949,7,1.071143288237457,page tracked,2026-12-02,2026-12-08
+Marvel_Cinematic_Universe,Walt Disney,DIS,NYSE,owned by,2026-12-08,13518,87158,7,1.1014122759369906,company tracked,2026-12-02,2026-12-08
+General_Dynamics_F-16_Fighting_Falcon,General Dynamics,GD,NYSE,developed by,2026-12-05,13412,57922,1,1.8079532689283309,company tracked,2026-12-02,2026-12-08
+WhatsApp,Meta Platforms,META,Nasdaq,developed by,2026-12-04,11418,75381,7,1.07105670465738,page tracked,2026-12-02,2026-12-08
+AR-15–style_rifle,"Sturm, Ruger & Co.",RGR,NYSE,made by,2026-12-03,11173,59435,2,1.389043139530065,new to the index,2026-12-02,2026-12-08
+Lockheed_Martin_F-35_Lightning_II,Lockheed Martin,LMT,NYSE,made by,2026-12-04,10897,56065,1,1.447529224229543,page tracked,2026-12-02,2026-12-08
+Vevo,Alphabet Inc.,GOOGL,Nasdaq,owned by,2026-12-08,10151,55217,1,1.3514844894155238,new to the index,2026-12-02,2026-12-08
+Anthropic,Anthropic,ANT,Nasdaq,is the company,2026-12-03,9398,58016,5,1.1598173515981736,new to the index,2026-12-02,2026-12-08
+Reddit,Reddit Inc.,RDDT,NYSE,owned by,2026-12-06,9289,57313,6,1.160544727636182,page tracked,2026-12-02,2026-12-08
+Dynatrace,Dynatrace,DT,NYSE,is the company,2026-12-02,8699,60639,7,1.0048902579899885,new to the index,2026-12-02,2026-12-08
