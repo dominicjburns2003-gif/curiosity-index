@@ -58,3 +58,43 @@ With `factor_plan.md` and `model_choice_plan.md`, written the same day,
 this brings the project's pre-registered questions to 21. With so many, a
 single t-statistic of about 2 is not strong evidence; a stricter bar such
 as t of 3 (Harvey, Liu and Zhu, 2016) is noted alongside the usual 1.96.
+
+## Results (added on 9 Dec 2026, after running `src/seasonality_test.py` once)
+
+**1. How seasonal are the features?** Average correlation, across companies,
+with the same month a year earlier:
+
+| Feature | Correlation |
+|---|---|
+| product_growth (6-month) | +0.18 |
+| company_growth (6-month) | +0.11 |
+| gap (6-month) | +0.04 |
+| product_yoy | −0.24 |
+| company_yoy | −0.26 |
+| gap_yoy | −0.33 |
+
+As expected, `product_growth` repeats with the calendar (+0.18). The
+year-on-year features remove that; their negative correlation is
+mechanical (a one-off spike raises this year's figure and lowers next
+year's, when it becomes the comparison month), not a new seasonality.
+
+**2. The test.** January 2022 to October 2026 picks, 58 months, top 100 among
+S&P 500 members at the time, after costs (average member: $100 became $168):
+
+| Model | Above average member, a month (t) | $100 became | IC |
+|---|---|---|---|
+| Live (6-month growth) | +0.16% (1.10) | $183 | +0.002 |
+| Year-on-year | +0.18% (1.16) | $185 | −0.001 |
+
+Year-on-year minus live: **+0.02% a month (t 0.27).**
+
+**Verdict, by the rule fixed in advance: removing seasonality does not
+help.** The product feature is clearly seasonal, but taking the season out
+changes the result by 0.02% a month, well within noise. As expected, there
+was little product-attention effect to clean up. The live model is not
+changed.
+
+**All three checks of 9 Dec 2026 together:** attention adds nothing beyond
+size, momentum and volatility; a linear model does about as well as the
+trees; choosing the settings properly or removing seasonality changes
+nothing. 21 pre-registered questions, none passing t 3.

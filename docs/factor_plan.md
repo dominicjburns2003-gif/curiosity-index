@@ -51,3 +51,59 @@ information coefficient (IC), and the monthly difference between the two
   significant alpha, and no significant difference from the controls-only
   model.
 - Run once and reported whatever the result.
+
+## Results (added on 9 Dec 2026, after running `src/factor_test.py` once)
+
+January 2022 to October 2026 picks, 58 months (57 in the regressions: the
+factors run to September 2026), top 100 among S&P 500 members at the time,
+after costs. The live model's result is slightly different from the 23 Nov
+checks (+0.17%, t 1.01) because one more month (October 2026) and the
+refreshed data are included.
+
+**2. Controls only vs the live model**
+
+| Model | Above average member, a month (t) | $100 became | IC |
+|---|---|---|---|
+| Live (attention + controls) | +0.16% (1.10) | $183 | +0.002 |
+| Controls only (no attention) | +0.19% (1.14) | $185 | +0.002 |
+| Average member company | | $168 | |
+
+Live minus controls only: **−0.03% a month (t −0.31).**
+
+**1. Factor regression of the live strategy's return above the average member**
+
+| | Coefficient | t |
+|---|---|---|
+| Alpha (a month) | +0.19% | 1.49 |
+| Market (Mkt-RF) | 0.05 | 1.84 |
+| Size (SMB) | 0.15 | 2.66 |
+| Value (HML) | −0.09 | −1.57 |
+| Profitability (RMW) | −0.09 | −2.02 |
+| Investment (CMA) | 0.07 | 1.15 |
+| Momentum (Mom) | 0.01 | 0.39 |
+
+R² 0.34. On its return above the risk-free rate, the strategy has a market
+beta of 1.00, size 0.36 (t 4.9), investment 0.34 (t 4.1), and an alpha of
++0.22% a month (t 1.33).
+
+**Verdict, by the rules fixed in advance:**
+
+- **Attention adds nothing beyond the controls.** A model that never sees
+  Wikipedia does as well (slightly better) than the live model; the
+  difference is −0.03% a month, t −0.31.
+- **The edge is not explained away by the factors, but it is not
+  significant either.** The alpha (+0.19%, t 1.49) is if anything larger
+  than the raw excess (+0.16%), mainly because the tilt towards smaller
+  companies cost money: small companies lagged over the period (SMB
+  averaged −0.27% a month, so a loading of 0.15 cost about 0.04% a
+  month). So the
+  rule's first condition (alpha smaller than the raw excess) is not met;
+  the second (t below 1.96) is.
+- **As expected**, the strategy leans towards smaller companies (SMB 0.15,
+  t 2.7) than the average member. **Not expected:** a tilt away from
+  profitable companies (RMW −0.09, t −2.0), and no momentum tilt despite
+  momentum being one of the model's two most used features.
+- **Reading:** the model's small, insignificant edge comes from the
+  controls, not from attention. This is consistent with the feature
+  importance (half the splits on size, momentum and volatility) and with the
+  earlier finding that company attention alone adds nothing.

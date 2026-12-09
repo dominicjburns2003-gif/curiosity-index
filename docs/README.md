@@ -24,6 +24,9 @@ whatever they were. Read them in this order:
 | 16 | [live_market_attention_plan.md](live_market_attention_plan.md) | Live, from 20 Nov 2026: hold 50% cash when market-wide attention is in its top 10%? (and the worry gauge) | Running; first check November 2027 |
 | 17 | [learning_rate_plan.md](learning_rate_plan.md) | Does the strategy's conclusion depend on the learning rate? (0.01 to 0.2, and with the number of trees) | No: no setting reaches t 1.96 (best 1.50, at 0.01); higher rates broadly do worse |
 | 18 | [l2_plan.md](l2_plan.md) | Does the conclusion depend on the L2 penalty? (0 to 10,000) | No: no setting reaches t 1.96 (best 1.05, at L2 = 0); L2 = 1 and 0 are the same |
+| 19 | [factor_plan.md](factor_plan.md) | Is the strategy's edge just size, momentum and the standard factors? Does a model with no attention do as well? | A no-attention model does as well (difference −0.03% a month, t −0.31); alpha +0.19% (t 1.49), small-company tilt |
+| 20 | [model_choice_plan.md](model_choice_plan.md) | Do the trees beat a linear model? What if the settings are chosen by nested validation on the past only? | No: ridge within 0.09% (t −0.63); nested choice jumps from 0.01 to 0.2 and changes nothing (t −0.27) |
+| 21 | [seasonality_plan.md](seasonality_plan.md) | Does removing seasonality (year-on-year attention) help? | No: product attention is seasonal (+0.18), but year-on-year changes the result by +0.02% (t 0.27) |
 
 The top-100 version and the survivorship check are in `strategy_plan.md`
 (addendum of 10 Nov 2026). Exploratory checks, not planned in advance, are

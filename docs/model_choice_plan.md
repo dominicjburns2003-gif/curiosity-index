@@ -56,3 +56,45 @@ with its t-statistic.
 - Expected beforehand: ridge and both trees within about 0.1% a month of
   each other, none significant.
 - Run once and reported whatever the result.
+
+## Results (added on 9 Dec 2026, after running `src/model_choice_test.py` once)
+
+**Coding detail settled before any result was seen:** ridge regression
+cannot take missing values, which the trees treat as a branch of their own.
+The first run stopped with an error before producing any output. A missing
+rank is therefore set to 0.5 (the middle) and each feature gets a 0/1 column
+saying it was missing, so the linear model has the same information.
+
+January 2022 to October 2026 picks, 58 months, top 100 among S&P 500 members
+at the time, after costs (average member: $100 became $168):
+
+| Model | Above average member, a month (t) | $100 became | IC | vs fixed tree, a month (t) |
+|---|---|---|---|---|
+| **Tree, fixed settings (live)** | **+0.16% (1.10)** | **$183** | **+0.002** | |
+| Ridge (linear) | +0.07% (0.36) | $172 | −0.001 | −0.09% (−0.63) |
+| Tree, nested validation | +0.14% (0.91) | $180 | +0.007 | −0.02% (−0.27) |
+
+Settings chosen by nested validation (validation IC in brackets):
+
+| Test year | Learning rate | Depth |
+|---|---|---|
+| 2022 | 0.025 | 4 (+0.054) |
+| 2023 | 0.2 | 4 (+0.025) |
+| 2024 | 0.01 | 3 (+0.026) |
+| 2025 | 0.01 | 4 (+0.048) |
+| 2026 | 0.025 | 3 (+0.021) |
+
+**Verdict, by the rules fixed in advance:**
+
+- **The trees do not beat a linear model measurably**: the fixed tree is
+  ahead of ridge by 0.09% a month, but with t 0.63. Neither is significant.
+- **Nested validation gives almost the same result as the fixed settings**
+  (−0.02% a month, t −0.27). The choice jumps around: learning rates from
+  0.01 to 0.2 across five years, which confirms that the setting does not
+  matter for a signal this weak. The live model keeps 0.05, as planned.
+- **Not expected:** the validation ICs (+0.02 to +0.05) are several times
+  higher than the ICs the same models then reach on the test years (about
+  +0.007). Picking the best of 15 settings flatters the validation score,
+  and what worked in one year did not carry into the next. This is itself
+  the strongest argument against tuning on any period and reporting that
+  period's result.
