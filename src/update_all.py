@@ -16,6 +16,7 @@ Runs every step of the pipeline in order, so the data, results and charts
   9. earnings dates and the earnings test     fetch_earnings.py, earnings_test.py
  10. the longer test from 2020                 longer_test.py
  11. the live track record                     track_record.py
+ 11b. the shadow record (comparison only)      shadow_record.py
  12. the final click-through tests             clickthrough_tests.py
  13. this week's trending products             trending.py
  13b. Discovery: listed companies among the most-read pages  discovery.py
@@ -53,6 +54,7 @@ STEPS = [
     ["earnings_test.py"],
     ["longer_test.py"],
     ["track_record.py"],
+    ["shadow_record.py"],  # after strategy.py, so both record a month's picks the same day
     ["clickthrough_tests.py"],
     ["fetch_descriptions.py"],
     ["trending.py"],

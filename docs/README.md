@@ -27,6 +27,7 @@ whatever they were. Read them in this order:
 | 19 | [factor_plan.md](factor_plan.md) | Is the strategy's edge just size, momentum and the standard factors? Does a model with no attention do as well? | A no-attention model does as well (difference −0.03% a month, t −0.31); alpha +0.19% (t 1.49), small-company tilt |
 | 20 | [model_choice_plan.md](model_choice_plan.md) | Do the trees beat a linear model? What if the settings are chosen by nested validation on the past only? | No: ridge within 0.09% (t −0.63); nested choice jumps from 0.01 to 0.2 and changes nothing (t −0.27) |
 | 21 | [seasonality_plan.md](seasonality_plan.md) | Does removing seasonality (year-on-year attention) help? | No: product attention is seasonal (+0.18), but year-on-year changes the result by +0.02% (t 0.27) |
+| 22 | [shadow_plan.md](shadow_plan.md) | Live, from January 2027: would the live model pick better if trained only on S&P 500 members at the time? (a shadow record; the live strategy is unchanged) | Running; first review January 2028 |
 
 The top-100 version and the survivorship check are in `strategy_plan.md`
 (addendum of 10 Nov 2026). Exploratory checks, not planned in advance, are
