@@ -1,11 +1,11 @@
 group,test,detail,result,t_stat,months,growth_100,growth_100_benchmark
-broad new,long-short,clicks,0.0062201144231280835,2.8643696292010588,58,,
-broad new,sort,Click-through vs normal,0.0029057824425270896,0.9092496956848571,101,,
-broad new,sort,Click-through change,0.0027230987672151818,0.9654306126286288,106,,
-"broad new, with products",long-short,clicks,-0.006519903336650123,-1.6365331102347116,58,,
-"broad new, with products",sort,Click-through vs normal,0.0029057824425270896,0.9092496956848571,101,,
-"broad new, with products",sort,Click-through change,0.0027230987672151818,0.9654306126286288,106,,
-all,long-short,clicks,0.005362469332377458,2.0577214468233986,58,,
-all,sort,Click-through vs normal,0.0019767003030505123,0.9590839986956375,101,,
-all,sort,Click-through change,0.0018684077587815683,1.0956043974741352,106,,
-"all, with products",click-through added (long-only),A + click-through minus A,-5.528870343320939e-05,-0.03937732314826033,58,162.92427797286223,163.4347805028779
+broad new,long-short,clicks,0.005524343758138555,2.611909342131644,58,,
+broad new,sort,Click-through vs normal,0.0029057842820980253,0.9092502417155448,101,,
+broad new,sort,Click-through change,0.0027230908064246576,0.9654279211515133,106,,
+"broad new, with products",long-short,clicks,-0.00633470600608717,-1.5806681895391617,58,,
+"broad new, with products",sort,Click-through vs normal,0.0029057842820980253,0.9092502417155448,101,,
+"broad new, with products",sort,Click-through change,0.0027230908064246576,0.9654279211515133,106,,
+all,long-short,clicks,0.005953288666991852,2.3222388924346418,58,,
+all,sort,Click-through vs normal,0.001976699516327415,0.9590837454343331,101,,
+all,sort,Click-through change,0.0018684020832901126,1.09560110676186,106,,
+"all, with products",click-through added (long-only),A + click-through minus A,0.00028871432441806357,0.18440705698852825,58,164.17374430959936,161.7259064333504

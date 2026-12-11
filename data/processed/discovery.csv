@@ -1,24 +1,25 @@
 article,company,ticker,exchange,link,peak_day,peak_views,week_views,days_in_top,surge,status,week_start,week_end
-Berkshire_Hathaway,Berkshire Hathaway,BRK-B,NYSE,is the company,2026-12-02,184857,308051,6,9.003214442261799,page tracked,2026-12-02,2026-12-08
-Nancy_Grace_Roman_Space_Telescope,Exelis Inc.,,NYSE,made by,2026-12-08,49950,102572,2,5.6953365512523275,new to the index,2026-12-02,2026-12-08
-Nvidia,Nvidia,NVDA,Nasdaq,is the company,2026-12-04,38123,143357,7,2.173613090826159,page tracked,2026-12-02,2026-12-08
-YouTube,Alphabet,GOOGL,Nasdaq,owned by,2026-12-04,35792,237596,7,1.0641612653862162,page tracked,2026-12-02,2026-12-08
-Motive_Studio,Electronic Arts,EA,Nasdaq,part of,2026-12-03,30726,83814,2,3.472649186256781,new to the index,2026-12-02,2026-12-08
-Google_News,Alphabet,GOOGL,Nasdaq,owned by,2026-12-02,26410,71234,1,3.5351597358557916,company tracked,2026-12-02,2026-12-08
-Manchester_United_F.C.,Manchester United F.C.,MANU,NYSE,is the company,2026-12-05,23599,108426,7,1.6692090961604205,new to the index,2026-12-02,2026-12-08
-Google,Alphabet,GOOGL,Nasdaq,is the company,2026-12-08,20573,127928,7,1.1498113734805087,page tracked,2026-12-02,2026-12-08
-Facebook,Meta Platforms,META,Nasdaq,owned by,2026-12-04,15708,102480,7,1.0861568247821878,company tracked,2026-12-02,2026-12-08
-Instagram,Meta Platforms,META,Nasdaq,developed by,2026-12-04,15285,105630,7,1.0151087497924622,page tracked,2026-12-02,2026-12-08
-Google_Chrome,Alphabet,GOOGL,Nasdaq,developed by,2026-12-07,15281,93250,7,1.1759288948171709,company tracked,2026-12-02,2026-12-08
-Rockstar_Games,Take-Two Interactive,TTWO,Nasdaq,part of,2026-12-02,14955,83195,7,1.3149179366940211,company tracked,2026-12-02,2026-12-08
-Google_Search,Alphabet,GOOGL,Nasdaq,owned by,2026-12-04,14396,84609,5,1.2301995356985174,company tracked,2026-12-02,2026-12-08
-Wordle,The New York Times Company,NYT,NYSE,owned by,2026-12-07,14080,92949,7,1.071143288237457,page tracked,2026-12-02,2026-12-08
-Marvel_Cinematic_Universe,Walt Disney,DIS,NYSE,owned by,2026-12-08,13518,87158,7,1.1014122759369906,company tracked,2026-12-02,2026-12-08
-General_Dynamics_F-16_Fighting_Falcon,General Dynamics,GD,NYSE,developed by,2026-12-05,13412,57922,1,1.8079532689283309,company tracked,2026-12-02,2026-12-08
-WhatsApp,Meta Platforms,META,Nasdaq,developed by,2026-12-04,11418,75381,7,1.07105670465738,page tracked,2026-12-02,2026-12-08
-AR-15–style_rifle,"Sturm, Ruger & Co.",RGR,NYSE,made by,2026-12-03,11173,59435,2,1.389043139530065,new to the index,2026-12-02,2026-12-08
-Lockheed_Martin_F-35_Lightning_II,Lockheed Martin,LMT,NYSE,developed by,2026-12-04,10897,56065,1,1.447529224229543,page tracked,2026-12-02,2026-12-08
-Vevo,Alphabet Inc.,GOOGL,Nasdaq,owned by,2026-12-08,10151,55217,1,1.3514844894155238,new to the index,2026-12-02,2026-12-08
-Anthropic,Anthropic,ANT,Nasdaq,is the company,2026-12-03,9398,58016,5,1.1598173515981736,new to the index,2026-12-02,2026-12-08
-Reddit,Reddit Inc.,RDDT,NYSE,owned by,2026-12-06,9289,57313,6,1.160544727636182,page tracked,2026-12-02,2026-12-08
-Dynatrace,Dynatrace,DT,NYSE,is the company,2026-12-02,8699,60639,7,1.0048902579899885,new to the index,2026-12-02,2026-12-08
+Nancy_Grace_Roman_Space_Telescope,Exelis Inc.,,NYSE,made by,2026-12-08,49950,125721,4,3.9553391139090155,new to the index,2026-12-04,2026-12-10
+Nvidia,Nvidia,NVDA,Nasdaq,is the company,2026-12-04,38123,117228,7,2.8915744896024274,page tracked,2026-12-04,2026-12-10
+YouTube,Alphabet,GOOGL,Nasdaq,owned by,2026-12-10,36319,241107,7,1.0640955524737776,page tracked,2026-12-04,2026-12-10
+Berkshire_Hathaway,Berkshire Hathaway,BRK-B,NYSE,is the company,2026-12-04,24543,85178,4,2.4285973447678733,page tracked,2026-12-04,2026-12-10
+Manchester_United_F.C.,Manchester United F.C.,MANU,NYSE,is the company,2026-12-05,23599,88272,7,2.1893835139857436,new to the index,2026-12-04,2026-12-10
+Google,Alphabet,GOOGL,Nasdaq,is the company,2026-12-10,20746,129342,7,1.1462300637224208,page tracked,2026-12-04,2026-12-10
+Vevo,Alphabet Inc.,GOOGL,Nasdaq,owned by,2026-12-09,18668,68501,3,2.2476672084763107,new to the index,2026-12-04,2026-12-10
+Google_Chrome,Alphabet,GOOGL,Nasdaq,developed by,2026-12-09,16188,96383,7,1.21114782717127,company tracked,2026-12-04,2026-12-10
+Facebook,Meta Platforms,META,Nasdaq,owned by,2026-12-04,15708,103361,7,1.0752398662909426,company tracked,2026-12-04,2026-12-10
+Google_Search,Alphabet,GOOGL,Nasdaq,owned by,2026-12-10,15556,87225,5,1.3023203895687117,company tracked,2026-12-04,2026-12-10
+Instagram,Meta Platforms,META,Nasdaq,developed by,2026-12-04,15285,105355,7,1.0182080603974686,page tracked,2026-12-04,2026-12-10
+Motive_Studio,Electronic Arts,EA,Nasdaq,owned by,2026-12-04,15051,59910,1,2.0131077375777435,new to the index,2026-12-04,2026-12-10
+Wordle,The New York Times Company,NYT,NYSE,owned by,2026-12-07,14080,93456,7,1.06430155210643,page tracked,2026-12-04,2026-12-10
+Toyota_Isis,Toyota,TM,NYSE,made by,2026-12-09,13636,58402,1,1.8276370459723899,company tracked,2026-12-04,2026-12-10
+Marvel_Cinematic_Universe,Walt Disney,DIS,NYSE,owned by,2026-12-10,13556,91215,7,1.0473480214785151,company tracked,2026-12-04,2026-12-10
+Anthropic,Anthropic,ANT,Nasdaq,is the company,2026-12-10,13431,61484,5,1.6770232867875055,new to the index,2026-12-04,2026-12-10
+General_Dynamics_F-16_Fighting_Falcon,General Dynamics,GD,NYSE,developed by,2026-12-05,13412,57613,1,1.8205922942919843,company tracked,2026-12-04,2026-12-10
+Reddit,Reddit Inc.,RDDT,NYSE,owned by,2026-12-10,12693,65258,7,1.4488347759916294,page tracked,2026-12-04,2026-12-10
+Rockstar_Games,Take-Two Interactive,TTWO,Nasdaq,part of,2026-12-04,12532,71685,7,1.2711443206599833,company tracked,2026-12-04,2026-12-10
+WhatsApp,Meta Platforms,META,Nasdaq,developed by,2026-12-09,11819,76756,7,1.0920430571168978,page tracked,2026-12-04,2026-12-10
+Lockheed_Martin_F-35_Lightning_II,Lockheed Martin,LMT,NYSE,developed by,2026-12-04,10897,55756,1,1.4575001671905303,page tracked,2026-12-04,2026-12-10
+Dynatrace,Dynatrace,DT,NYSE,is the company,2026-12-05,8695,60602,7,1.0050667540023503,new to the index,2026-12-04,2026-12-10
+Claude_(AI),Anthropic,ANT,Nasdaq,owned by,2026-12-06,8262,52170,1,1.1289969937141295,new to the index,2026-12-04,2026-12-10
+Pixel_2,Alphabet,GOOGL,Nasdaq,developed by,2026-12-06,8262,52059,1,1.1318583464620864,company tracked,2026-12-04,2026-12-10
