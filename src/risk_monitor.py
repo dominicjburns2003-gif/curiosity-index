@@ -10,8 +10,10 @@ market-wide attention).
 2. Live test, as pre-registered in docs/live_market_attention_plan.md
    (committed on 14 Nov 2026 before this was written): each week's
    market-wide attention signal; from the decision on 20 Nov 2026, each
-   decision is appended to market_attention_live_log.csv once and never
-   changed; then the rule (50% S&P 500 and 50% cash in high weeks, otherwise
+   decision (the last trading day of a finished week) is appended to
+   market_attention_live_log.csv once and never changed. Until 24 Dec 2026 a
+   bug also logged the days in between; those rows stay in the log but are
+   not used (see the plan's note of 25 Dec 2026). Then the rule (50% S&P 500 and 50% cash in high weeks, otherwise
    all S&P 500) is followed week by week against holding the S&P 500.
 
 Writes worry_gauge_weekly.csv, worry_gauge_latest.csv,
@@ -120,14 +122,24 @@ def market_attention(prices: pd.DataFrame) -> pd.DataFrame:
     return weekly
 
 
-def record_decisions(weekly: pd.DataFrame) -> pd.DataFrame:
-    """Append each new live decision once; rows already recorded are never changed."""
+def decision_days(prices: pd.DataFrame) -> pd.DatetimeIndex:
+    """The last trading day of each finished week: a Friday, or, when the Friday
+    is a holiday, the day before, known once the next week has started trading."""
+    trading = prices["SPY"].dropna().index
+    last = pd.DatetimeIndex(trading.to_series().groupby(trading.to_period("W-FRI")).max().values)
+    return last if last[-1].weekday() == 4 else last[:-1]
+
+
+def record_decisions(weekly: pd.DataFrame, prices: pd.DataFrame) -> pd.DataFrame:
+    """Append each new weekly decision once; rows already recorded are never changed.
+    Returns the weekly decisions only."""
     path = DATA_DIR / "market_attention_live_log.csv"
     log = (pd.read_csv(path, parse_dates=["decision_day"]) if path.exists()
            else pd.DataFrame(columns=["decision_day", "recorded_on", "signal", "threshold_90th", "high", "sp500_weight"]))
     done = set(log["decision_day"])
     new = []
-    for day, row in weekly[weekly.index >= FIRST_LIVE_DECISION].iterrows():
+    final = decision_days(prices)
+    for day, row in weekly[(weekly.index >= FIRST_LIVE_DECISION) & weekly.index.isin(final)].iterrows():
         if day in done or pd.isna(row["threshold_90th"]):
             continue
         new.append({"decision_day": day, "recorded_on": date.today(), "signal": row["signal"],
@@ -138,21 +150,22 @@ def record_decisions(weekly: pd.DataFrame) -> pd.DataFrame:
         log["decision_day"] = pd.to_datetime(log["decision_day"]).dt.date
         log.to_csv(path, index=False)
         print(f"Live test: recorded {len(new)} new decision(s)")
-    return log
+    return log[pd.to_datetime(log["decision_day"]).isin(final)]
 
 
 def follow_rule(log: pd.DataFrame, prices: pd.DataFrame) -> None:
-    """The rule against holding the S&P 500, from the close on each decision day to the next."""
+    """The rule against holding the S&P 500, from the close on each weekly decision day to the next."""
+    final = decision_days(prices)
     spy = prices["SPY"].dropna()
     rf_month = pd.read_csv(DATA_DIR / "ff_factors_monthly.csv", index_col="month")["RF"]
     rows, before = [], 1.0
     log = log.assign(decision_day=pd.to_datetime(log["decision_day"])).sort_values("decision_day")
     for _, row in log.iterrows():
         start = row["decision_day"]
-        later = log.loc[log["decision_day"] > start, "decision_day"]
-        end = later.iloc[0] if len(later) else start + pd.Timedelta(days=7)
-        if start not in spy.index or end not in spy.index:
+        later = final[final > start]
+        if not len(later):
             continue  # the week is not over yet
+        end = later[0]
         r_spy = spy[end] / spy[start] - 1
         month = start.strftime("%Y-%m")
         rf_m = rf_month.get(month, rf_month.iloc[-1])  # the latest rate if this month is not published yet
@@ -176,7 +189,7 @@ def main() -> None:
     latest = weekly.iloc[-1]
     print(f"Market-wide attention: decision day {weekly.index[-1].date()}, signal {latest['signal']:+.3f}, "
           f"90th percentile {latest['threshold_90th']:+.3f}, {'HIGH' if latest['high'] else 'normal'}")
-    follow_rule(record_decisions(weekly), prices)
+    follow_rule(record_decisions(weekly, prices), prices)
 
 
 if __name__ == "__main__":

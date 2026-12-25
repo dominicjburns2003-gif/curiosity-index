@@ -1437,7 +1437,8 @@ with track:
                 "this again fairly, so a simple rule was fixed in advance and is followed here week by "
                 f"week, from Friday 20 November 2026 ([the plan]({LIVE_TEST_PLAN_URL})). **Rule:** when the "
                 "signal is above the 90th percentile of all earlier weeks, hold 50% S&P 500 and 50% cash "
-                "for the next week; otherwise hold the S&P 500."
+                "for the next week; otherwise hold the S&P 500. Each decision is taken on the last trading day "
+                "of the week; before then, the signal shown is the week so far."
             )
             latest_signal = attention_weekly.iloc[-1]
             decided = pd.Timestamp(latest_signal["decision_day"])

@@ -44,6 +44,16 @@ simple rule now, and records every decision as it is made.
   recording it a day or two late (when Wikipedia publishes late) cannot use
   any later information.
 
+**Note of 25 December 2026: a recording bug, fixed.** From 20 November to 24
+December the code also logged a decision on the trading days in between, not
+only on the last trading day of the week, and the running result switched from
+day to day. The rule above was always weekly. No signal was high in that time,
+so the rule held 100% S&P 500 throughout and no result changed. The extra
+rows stay in the log, as rows are never changed, but only the weekly decisions
+(20 and 27 November, 4, 11 and 18 December) count, for the rule and for the
+main test. Since the fix, a decision is logged only once its week is over:
+when a Friday is a holiday, that is once the next week has started trading.
+
 ## How it will be judged
 
 Results are shown on the site as they come in, but no verdict is given before
