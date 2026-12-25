@@ -8,10 +8,11 @@ name: Daily update
 
 on:
   schedule:
-    # 22:00 UTC (23:00 in Lyon in winter): after the US market close (21:00 UTC in
+    # 22:17 UTC (23:17 in Lyon in winter): after the US market close (21:00 UTC in
     # winter, 20:00 in summer) and after Wikimedia publishes the previous day's views,
     # which happens in the afternoon or evening UTC (a 07:00 run always missed a day)
-    - cron: "0 22 * * *"
+    # Not on the hour: GitHub is busiest then and starts scheduled runs late
+    - cron: "17 22 * * *"
   workflow_dispatch:
 
 permissions:

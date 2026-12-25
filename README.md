@@ -72,6 +72,7 @@ curiosity-index/
 │   ├── fetch_pageviews.py                      daily views 2017-now, monthly totals, spikes capped
 │   ├── fetch_clickstream.py                    clicks into every company page, Nov 2017-now
 │   ├── fetch_prices.py, fetch_market_cap.py    prices, returns, factors; market cap in dollars
+│   ├── latest_prices.py                        fills the newest day's price when Yahoo leaves it empty
 │   ├── fetch_earnings.py, fetch_descriptions.py   earnings dates and estimates; company descriptions
 │   ├── build_features.py                       the monthly panel: attention features, controls, targets
 │   ├── backtest.py, chart_sorts.py             portfolio sorts and their chart
@@ -83,7 +84,7 @@ curiosity-index/
 │   ├── track_record.py                         follows the recorded live picks day by day
 │   ├── trending.py, discovery.py               this week's attention jumps; listed companies in Wikipedia's top 1,000
 │   └── update_all.py                           every step in order: what GitHub Actions runs each evening
-├── .github/workflows/update.yml                daily update at 22:00 UTC, commits new data
+├── .github/workflows/update.yml                daily update at 22:17 UTC, commits new data
 ├── app/streamlit_app.py                        the web app
 ├── data/mapping/                               company and product lists, checks, reviews, decisions
 ├── data/processed/                             page views, clickstream, prices, panel, results

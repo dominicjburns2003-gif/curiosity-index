@@ -44,6 +44,8 @@ import time
 import pandas as pd
 import yfinance as yf
 
+from latest_prices import complete_latest_day
+
 START = "2016-01-01"
 MAX_GAP = 0.25  # drop share counts more than 25% away from their neighbours
 MAX_JUMP = 0.15  # a monthly change this big that later reverses is an error
@@ -168,6 +170,7 @@ def main() -> None:
             time.sleep(5)
         else:
             raise RuntimeError(f"No prices for {ticker} after 3 retries")
+    prices, _ = complete_latest_day(prices)
     month_end = prices.resample("ME").last()
     if month_end.index[-1] >= pd.Timestamp.today().normalize():
         month_end = month_end.iloc[:-1]  # current month not finished

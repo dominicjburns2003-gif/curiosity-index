@@ -28,6 +28,7 @@ import pandas as pd
 import requests
 import yfinance as yf
 
+from latest_prices import complete_latest_day
 from wiki_api import HEADERS
 
 # Prices start a year before the clickstream (Nov 2017), because momentum
@@ -98,6 +99,7 @@ def main() -> None:
             time.sleep(5)
         else:
             raise RuntimeError(f"No price data for {ticker} after 3 retries")
+    prices, volume = complete_latest_day(prices, volume)
     # One calendar for every market: the days the US market was open. London has
     # different holidays; keeping its extra days would put gaps in every US
     # series (and the US days it misses are simply gaps for UK shares)
