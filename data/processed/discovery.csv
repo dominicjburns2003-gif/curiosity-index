@@ -1,23 +1,20 @@
 article,company,ticker,exchange,link,peak_day,peak_views,week_views,days_in_top,surge,status,week_start,week_end
-Marvel_Cinematic_Universe,Walt Disney,DIS,NYSE,owned by,2026-12-18,49355,299084,7,1.1858054130677655,company tracked,2026-12-16,2026-12-22
-YouTube,Alphabet,GOOGL,Nasdaq,owned by,2026-12-21,41079,260834,7,1.1215854019248708,page tracked,2026-12-16,2026-12-22
-The_Legend_of_Zelda,Nintendo,NTDOY,Nasdaq,developed by,2026-12-22,29947,73624,1,4.113881447901641,company tracked,2026-12-16,2026-12-22
-Google,Alphabet,GOOGL,Nasdaq,is the company,2026-12-16,21202,133458,7,1.1332311858608894,page tracked,2026-12-16,2026-12-22
-Manchester_United_F.C.,Manchester United F.C.,MANU,NYSE,is the company,2026-12-20,21070,86336,7,1.9369962920969572,new to the index,2026-12-16,2026-12-22
-Facebook,Meta Platforms,META,Nasdaq,owned by,2026-12-18,16532,106463,7,1.1029789505287386,company tracked,2026-12-16,2026-12-22
-Google_Search,Alphabet,GOOGL,Nasdaq,owned by,2026-12-16,15527,71109,3,1.6761181677521502,company tracked,2026-12-16,2026-12-22
-Instagram,Meta Platforms,META,Nasdaq,developed by,2026-12-16,15170,96666,7,1.1168646313929518,page tracked,2026-12-16,2026-12-22
-Wordle,The New York Times Company,NYT,NYSE,owned by,2026-12-16,14915,90488,7,1.1841530705410663,page tracked,2026-12-16,2026-12-22
-SpaceX_Starship,SpaceX,SPCX,Nasdaq,owned by,2026-12-22,13536,57213,1,1.8594683700803627,page tracked,2026-12-16,2026-12-22
-Reddit,Reddit Inc.,RDDT,NYSE,owned by,2026-12-16,10934,58730,5,1.3725834797891037,page tracked,2026-12-16,2026-12-22
-Anthropic,Anthropic,ANT,Nasdaq,is the company,2026-12-18,10917,66486,6,1.1787507423203585,new to the index,2026-12-16,2026-12-22
-Google_Chrome,Alphabet,GOOGL,Nasdaq,developed by,2026-12-16,10364,65298,7,1.131976553682601,company tracked,2026-12-16,2026-12-22
-Nissan_Skyline,Nissan,NSANY,Nasdaq,made by,2026-12-16,10179,54091,1,1.3908271087629804,new to the index,2026-12-16,2026-12-22
-WhatsApp,Meta Platforms,META,Nasdaq,developed by,2026-12-16,10118,62923,7,1.1496638575892433,page tracked,2026-12-16,2026-12-22
-Skydance,Skydance,SKYD,NYSE,is the company,2026-12-19,9944,53201,1,1.3792912129828698,page tracked,2026-12-16,2026-12-22
-Nvidia,Nvidia,NVDA,Nasdaq,is the company,2026-12-16,8801,53937,2,1.169930875576037,page tracked,2026-12-16,2026-12-22
-Dynatrace,Dynatrace,DT,NYSE,is the company,2026-12-16,8741,59956,7,1.0240359269745192,new to the index,2026-12-16,2026-12-22
-Lowe's,Lowe's,LOW,NYSE,is the company,2026-12-22,7910,51587,1,1.0866130915584862,page tracked,2026-12-16,2026-12-22
-BMW_5_Series_(E39),BMW,BMWYY,Nasdaq,made by,2026-12-20,7852,51597,1,1.076968796433878,new to the index,2026-12-16,2026-12-22
-Marvel_Comics,Walt Disney,DIS,NYSE,owned by,2026-12-20,7852,51283,1,1.0847551288250328,company tracked,2026-12-16,2026-12-22
-Roblox,RBLX,RBLX,NYSE,developed by,2026-12-20,7852,50963,1,1.0928069402240728,new to the index,2026-12-16,2026-12-22
+Marvel_Cinematic_Universe,Walt Disney,DIS,NYSE,owned by,2026-12-18,49355,272542,7,1.3268245910380083,company tracked,2026-12-18,2026-12-24
+YouTube,Alphabet,GOOGL,Nasdaq,owned by,2026-12-21,41079,262685,7,1.1122171782352464,page tracked,2026-12-18,2026-12-24
+The_Legend_of_Zelda,Nintendo,NTDOY,Nasdaq,developed by,2026-12-22,29947,94194,3,2.7967375908602734,company tracked,2026-12-18,2026-12-24
+Manchester_United_F.C.,Manchester United F.C.,MANU,NYSE,is the company,2026-12-20,21070,87363,6,1.9069886715037785,new to the index,2026-12-18,2026-12-24
+Google,Alphabet,GOOGL,Nasdaq,is the company,2026-12-19,19534,125068,7,1.110580476434135,page tracked,2026-12-18,2026-12-24
+Facebook,Meta Platforms,META,Nasdaq,owned by,2026-12-18,16532,102959,7,1.1476969002742199,company tracked,2026-12-18,2026-12-24
+Instagram,Meta Platforms,META,Nasdaq,owned by,2026-12-20,13570,92935,7,1.025893025893026,page tracked,2026-12-18,2026-12-24
+SpaceX_Starship,SpaceX,SPCX,Nasdaq,owned by,2026-12-22,13536,62582,2,1.6559148554418301,page tracked,2026-12-18,2026-12-24
+Wordle,The New York Times Company,NYT,NYSE,owned by,2026-12-18,12853,86416,7,1.048325924717589,page tracked,2026-12-18,2026-12-24
+Google_Search,Alphabet,GOOGL,Nasdaq,owned by,2026-12-18,11183,57989,1,1.4335341622868862,company tracked,2026-12-18,2026-12-24
+Anthropic,Anthropic,ANT,Nasdaq,is the company,2026-12-18,10917,65021,5,1.2106683424515747,new to the index,2026-12-18,2026-12-24
+Skydance,Skydance,SKYD,NYSE,is the company,2026-12-19,9944,56192,1,1.2900882200311365,page tracked,2026-12-18,2026-12-24
+Google_Chrome,Alphabet,GOOGL,Nasdaq,developed by,2026-12-21,9802,62882,6,1.107987942727958,company tracked,2026-12-18,2026-12-24
+WhatsApp,Meta Platforms,META,Nasdaq,developed by,2026-12-21,9035,61088,6,1.0414385338020864,page tracked,2026-12-18,2026-12-24
+Dynatrace,Dynatrace,DT,NYSE,is the company,2026-12-24,8977,59552,6,1.064992585269402,new to the index,2026-12-18,2026-12-24
+Marvel_Comics,Walt Disney,DIS,NYSE,owned by,2026-12-24,8977,54274,1,1.1890853698920458,company tracked,2026-12-18,2026-12-24
+Lowe's,Lowe's,LOW,NYSE,is the company,2026-12-24,8977,54578,1,1.1811583079318435,page tracked,2026-12-18,2026-12-24
+Reddit,Reddit Inc.,RDDT,NYSE,owned by,2026-12-24,8977,55314,3,1.1623972203638562,page tracked,2026-12-18,2026-12-24
+Roblox,RBLX,RBLX,NYSE,developed by,2026-12-24,8977,53954,1,1.1975454120995175,new to the index,2026-12-18,2026-12-24
